@@ -1,0 +1,8 @@
+i)  pandas
+ii)  numpy
+iii) scikit-learn
+iv)  matplotlib
+v)   seaborn
+vi)  streamlit
+vii) imbalanced-learn
+viii) joblib

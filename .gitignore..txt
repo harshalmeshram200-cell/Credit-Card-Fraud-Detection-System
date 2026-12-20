@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Large dataset and processed data
+creditcard.csv
+processed_data.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and system files
+.env
+.DS_Store
